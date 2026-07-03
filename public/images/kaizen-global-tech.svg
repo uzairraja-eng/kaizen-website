@@ -1,0 +1,37 @@
+﻿<svg width="1536" height="900" viewBox="0 0 1536 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1536" height="900" fill="#07111F"/>
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1050 390) rotate(142) scale(650 430)">
+      <stop stop-color="#0A5DFF" stop-opacity="0.95"/>
+      <stop offset="0.48" stop-color="#103B72" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#07111F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1536" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3ED8FF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0A5DFF" stop-opacity="0.48"/>
+    </linearGradient>
+  </defs>
+  <rect width="1536" height="900" fill="url(#g1)"/>
+  <g opacity="0.22">
+    <path d="M0 120H1536M0 240H1536M0 360H1536M0 480H1536M0 600H1536M0 720H1536" stroke="#3ED8FF"/>
+    <path d="M144 0V900M288 0V900M432 0V900M576 0V900M720 0V900M864 0V900M1008 0V900M1152 0V900M1296 0V900M1440 0V900" stroke="#3ED8FF"/>
+  </g>
+  <g opacity="0.95">
+    <ellipse cx="1054" cy="410" rx="285" ry="285" stroke="#3ED8FF" stroke-width="3" opacity="0.75"/>
+    <ellipse cx="1054" cy="410" rx="285" ry="88" stroke="#3ED8FF" stroke-width="2" opacity="0.55"/>
+    <path d="M769 410H1339" stroke="#3ED8FF" stroke-width="2" opacity="0.5"/>
+    <path d="M1054 125C1120 195 1158 293 1158 410C1158 527 1120 625 1054 695C988 625 950 527 950 410C950 293 988 195 1054 125Z" stroke="#3ED8FF" stroke-width="2" opacity="0.48"/>
+    <path d="M821 304C920 255 1038 248 1159 276C1228 292 1285 318 1320 344" stroke="#0A5DFF" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+    <path d="M816 522C917 571 1035 578 1157 550C1226 534 1284 508 1321 482" stroke="#3ED8FF" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  </g>
+  <g>
+    <rect x="930" y="280" width="270" height="190" rx="14" fill="#0B1B31" stroke="#3ED8FF" stroke-opacity="0.52"/>
+    <rect x="960" y="316" width="210" height="16" rx="8" fill="#3ED8FF" opacity="0.72"/>
+    <rect x="960" y="354" width="148" height="12" rx="6" fill="#FFFFFF" opacity="0.48"/>
+    <rect x="960" y="384" width="180" height="12" rx="6" fill="#FFFFFF" opacity="0.32"/>
+    <rect x="960" y="414" width="126" height="12" rx="6" fill="#FFFFFF" opacity="0.28"/>
+  </g>
+  <g fill="#3ED8FF">
+    <circle cx="852" cy="288" r="8"/><circle cx="1220" cy="246" r="7"/><circle cx="1315" cy="464" r="8"/><circle cx="910" cy="602" r="7"/><circle cx="1112" cy="630" r="8"/>
+  </g>
+</svg>
