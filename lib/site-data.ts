@@ -132,7 +132,7 @@ export const projects = [
 export const testimonials = [
   {
     quote:
-      "Kaizen Outsourcing gave us a dependable global support layer and delivered a clean software platform without slowing our internal teams.",
+      "Kaixen Outsourcing gave us a dependable global support layer and delivered a clean software platform without slowing our internal teams.",
     name: "Maya Chen",
     role: "Operations Director, FinTech Group",
   },
@@ -144,7 +144,7 @@ export const testimonials = [
   },
   {
     quote:
-      "From cloud architecture to web development, Kaizen felt like an extension of our own team. Professional, responsive, and genuinely reliable.",
+      "From cloud architecture to web development, Kaixen felt like an extension of our own team. Professional, responsive, and genuinely reliable.",
     name: "Amara Ndlovu",
     role: "Founder, Digital Services Company",
   },
@@ -167,10 +167,10 @@ export const aboutCapabilities = [
 ];
 
 export const contactDetails = {
-  email: "info@kaizenoutsourcing.com",
-  whatsapp: "https://wa.me/923001234567",
-  office: "Global delivery office with remote-first support coverage",
-  phoneLabel: "+92 300 1234567",
+  email: "info@kaixenoutsourcing.com",
+  whatsapp: "https://wa.me/4407508032131",
+  office: "24 Forge Park, Oakpark, Tralee, Kerry, Ireland",
+  phoneLabel: "+44 075 08032131",
   phoneIcon: PhoneCall,
   launchIcon: Rocket,
   networkIcon: Network,

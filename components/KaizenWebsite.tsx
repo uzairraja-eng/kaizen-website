@@ -84,7 +84,7 @@ function Navbar() {
           </span>
           <span className="leading-tight">
             <span className="block text-base font-semibold text-white">
-              Kaizen
+              Kaixen
             </span>
             <span className="block text-xs font-medium uppercase tracking-[0.22em] text-cyanline">
               Outsourcing
@@ -144,7 +144,7 @@ function Hero() {
       className="relative min-h-screen overflow-hidden bg-midnight pt-20 text-white"
     >
       <img
-        src="/images/kaizen-global-tech.svg"
+        src="/images/kaixen-global-tech.svg"
         alt="Global enterprise technology operations center"
         className="absolute inset-0 h-full w-full object-cover opacity-75"
       />
@@ -161,7 +161,7 @@ function Hero() {
             Global IT Outsourcing & Software Development Solutions
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-200 sm:text-xl">
-            Kaizen Outsourcing is a trusted international technology partner
+            Kaixen Outsourcing is a trusted international technology partner
             delivering hardware outsourcing, technical support, infrastructure
             solutions, and custom software for ambitious organizations
             worldwide.
@@ -174,7 +174,7 @@ function Hero() {
               Contact Us <ArrowRight size={18} />
             </a>
             <a
-              href="mailto:info@kaizenoutsourcing.com?subject=Free%20Consultation%20Request"
+              href="mailto:info@kaixenoutsourcing.com?subject=Free%20Consultation%20Request"
               className="inline-flex items-center justify-center gap-2 rounded border border-cyanline/50 bg-cyanline/10 px-6 py-4 text-sm font-bold text-white transition hover:-translate-y-0.5 hover:bg-cyanline/15"
             >
               Get Free Consultation <Mail size={18} />
@@ -192,13 +192,13 @@ function About() {
       <div className="section-shell grid items-center gap-12 lg:grid-cols-[1.02fr_0.98fr]">
         <motion.div {...fadeUp}>
           <p className="text-sm font-semibold uppercase tracking-[0.24em] text-ocean">
-            About Kaizen
+            About Kaixen
           </p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-ink text-balance sm:text-5xl">
             International outsourcing built for modern technology operations.
           </h2>
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            Kaizen Outsourcing helps companies extend their technical capacity
+            Kaixen Outsourcing helps companies extend their technical capacity
             with dependable IT operations, infrastructure expertise, and product
             engineering. From remote support and managed hardware programs to
             cloud-ready software systems, we bring disciplined delivery to teams
@@ -292,7 +292,7 @@ function WhyChooseUs() {
         <SectionIntro
           eyebrow="Why Choose Us"
           title="Enterprise-grade delivery with responsive human support."
-          description="Kaizen combines technical maturity, operational speed, and practical consulting for businesses that cannot afford fragile systems."
+          description="Kaixen combines technical maturity, operational speed, and practical consulting for businesses that cannot afford fragile systems."
           light
         />
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -435,7 +435,7 @@ function Projects() {
         <SectionIntro
           eyebrow="Portfolio"
           title="Project experience across software, enterprise systems, and infrastructure."
-          description="Representative project categories that reflect the kind of technical outcomes Kaizen Outsourcing delivers for global teams."
+          description="Representative project categories that reflect the kind of technical outcomes Kaixen Outsourcing delivers for global teams."
         />
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {projects.map((project) => (
@@ -524,7 +524,7 @@ function Contact() {
     const name = String(form.get("name") || "");
     const email = String(form.get("email") || "");
     const message = String(form.get("message") || "");
-    window.location.href = `mailto:${contactDetails.email}?subject=${encodeURIComponent(`Website inquiry from ${name || "Kaizen website visitor"}`)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
+    window.location.href = `mailto:${contactDetails.email}?subject=${encodeURIComponent(`Website inquiry from ${name || "Kaixen website visitor"}`)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
     setSent(true);
   };
   return (
@@ -535,7 +535,7 @@ function Contact() {
             Contact
           </p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
-            Start a conversation with Kaizen Outsourcing.
+            Start a conversation with Kaixen Outsourcing.
           </h2>
           <p className="mt-6 text-lg leading-8 text-slate-300">
             Share your IT outsourcing, infrastructure, support, or software
@@ -544,6 +544,8 @@ function Contact() {
           </p>
           <div className="mt-9 grid gap-4">
             <a
+              target="_blank"
+              rel="noopener noreferrer"
               href={contactDetails.whatsapp}
               className="flex items-center gap-4 rounded border border-white/10 bg-white/[0.06] p-5 hover:bg-white/[0.1]"
             >
@@ -638,7 +640,7 @@ function Footer() {
             <span className="grid h-10 w-10 place-items-center rounded bg-gradient-to-br from-ocean to-cyanline font-black">
               K
             </span>
-            <span className="font-semibold">Kaizen Outsourcing</span>
+            <span className="font-semibold">Kaixen Outsourcing</span>
           </div>
           <p className="mt-5 max-w-sm text-sm leading-7 text-slate-400">
             Global IT outsourcing, technical support, infrastructure, and
@@ -679,7 +681,7 @@ function Footer() {
                 rel="noopener noreferrer"
                 href="https://www.linkedin.com/company/kaizan-outsourcing/"
                 className="grid h-10 w-10 place-items-center rounded border border-white/10 text-sm font-bold text-slate-300 hover:bg-white/10"
-                aria-label={`Kaizen Outsourcing ${label}`}
+                aria-label={`Kaixen Outsourcing ${label}`}
               >
                 {label}
               </a>
@@ -694,7 +696,7 @@ function Footer() {
         </div>
       </div>
       <div className="section-shell mt-10 border-t border-white/10 pt-6 text-sm text-slate-500">
-        Copyright © {year} Kaizen Outsourcing. All rights reserved.
+        Copyright © {year} Kaixen Outsourcing. All rights reserved.
       </div>
     </footer>
   );
