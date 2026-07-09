@@ -144,7 +144,7 @@ function Hero() {
       className="relative min-h-screen overflow-hidden bg-midnight pt-20 text-white"
     >
       <img
-        src="/images/kaixen-global-tech.svg"
+        src="/images/kaizen-global-tech.svg"
         alt="Global enterprise technology operations center"
         className="absolute inset-0 h-full w-full object-cover opacity-75"
       />
