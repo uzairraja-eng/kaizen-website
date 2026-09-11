@@ -3,7 +3,9 @@
 import { FormEvent, useMemo, useState } from "react";
 import { motion, type HTMLMotionProps } from "framer-motion";
 import {
+  ArrowLeft,
   ArrowRight,
+  CheckCircle2,
   ChevronLeft,
   ChevronRight,
   Mail,
@@ -16,9 +18,10 @@ import {
 import {
   aboutCapabilities,
   contactDetails,
+  landingSections,
   navItems,
   projects,
-  services,
+  serviceDetails,
   stats,
   strengths,
   testimonials,
@@ -75,9 +78,9 @@ function Navbar() {
         aria-label="Primary navigation"
       >
         <a
-          href="#home"
+          href="/#home"
           className="flex items-center gap-3"
-          aria-label="Kaizen Outsourcing home"
+          aria-label="Kaixen home"
         >
           <span className="grid h-11 w-11 place-items-center rounded bg-gradient-to-br from-ocean to-cyanline text-lg font-black text-white shadow-glow">
             K
@@ -87,7 +90,7 @@ function Navbar() {
               Kaixen
             </span>
             <span className="block text-xs font-medium uppercase tracking-[0.22em] text-cyanline">
-              Outsourcing
+              Business Services
             </span>
           </span>
         </a>
@@ -103,7 +106,7 @@ function Navbar() {
           ))}
         </div>
         <a
-          href="#contact"
+          href="/#contact"
           className="hidden items-center gap-2 rounded border border-cyanline/40 bg-white/10 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-white/15 lg:inline-flex"
         >
           Contact Us <ArrowRight size={16} />
@@ -158,17 +161,16 @@ function Hero() {
           className="max-w-3xl"
         >
           <h1 className="text-balance text-4xl font-semibold tracking-tight sm:text-6xl lg:text-7xl">
-            Global IT Outsourcing & Software Development Solutions
+            Software, Tax Filing & Accounting Services
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-8 text-slate-200 sm:text-xl">
-            Kaixen Outsourcing is a trusted international technology partner
-            delivering hardware outsourcing, technical support, infrastructure
-            solutions, and custom software for ambitious organizations
-            worldwide.
+            Kaixen helps businesses launch custom software, file taxes with
+            confidence, and keep accounting records clear through one dependable
+            service partner.
           </p>
           <div className="mt-9 flex flex-col gap-4 sm:flex-row">
             <a
-              href="#contact"
+              href="/#contact"
               className="inline-flex items-center justify-center gap-2 rounded bg-white px-6 py-4 text-sm font-bold text-midnight shadow-glow transition hover:-translate-y-0.5 hover:bg-cyan-50"
             >
               Contact Us <ArrowRight size={18} />
@@ -195,14 +197,13 @@ function About() {
             About Kaixen
           </p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-ink text-balance sm:text-5xl">
-            International outsourcing built for modern technology operations.
+            Business support built for software, tax, and accounting needs.
           </h2>
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            Kaixen Outsourcing helps companies extend their technical capacity
-            with dependable IT operations, infrastructure expertise, and product
-            engineering. From remote support and managed hardware programs to
-            cloud-ready software systems, we bring disciplined delivery to teams
-            that need speed and trust.
+            Kaixen helps individuals and businesses manage important work with
+            clarity and confidence. Our team supports custom software
+            development, tax filing, bookkeeping, reconciliations, reports, and
+            practical business services that keep daily operations organized.
           </p>
           <div className="mt-8 grid gap-3 sm:grid-cols-2">
             {aboutCapabilities.map((item) => (
@@ -235,12 +236,12 @@ function About() {
               size={34}
             />
             <h3 className="text-xl font-semibold">
-              Frontend-ready, globally minded, and delivery focused.
+              Organized, service-focused, and built around your business.
             </h3>
             <p className="mt-3 text-sm leading-7 text-slate-300">
-              Every engagement is structured around measurable response times,
-              scalable systems, clear communication, and practical technology
-              decisions.
+              Every engagement is handled with clear communication, careful
+              document handling, reliable delivery, and practical guidance from
+              start to finish.
             </p>
           </div>
         </motion.div>
@@ -251,37 +252,84 @@ function About() {
 
 function Services() {
   return (
-    <section id="services" className="section-padding bg-slate-50">
-      <div className="section-shell">
-        <SectionIntro
-          eyebrow="Services"
-          title="Complete IT outsourcing and software delivery capabilities."
-          description="A focused service portfolio for companies that need dependable support, stronger infrastructure, and modern digital products."
-        />
-        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {services.map((service, index) => (
-            <motion.article
-              key={service.title}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.5, delay: index * 0.04 }}
-              className="group rounded border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-ocean/35 hover:shadow-card"
+    <>
+      {landingSections.map((section, index) => {
+        const Icon = section.icon;
+        const isEven = index % 2 === 0;
+
+        return (
+          <section
+            key={section.id}
+            id={section.id}
+            className={`section-padding ${isEven ? "bg-slate-50" : "bg-white"}`}
+          >
+            <div
+              className={`section-shell grid items-center gap-10 lg:grid-cols-[0.92fr_1.08fr] ${
+                isEven ? "" : "lg:[&>*:first-child]:order-2"
+              }`}
             >
-              <div className="grid h-12 w-12 place-items-center rounded bg-blue-50 text-ocean transition group-hover:bg-ocean group-hover:text-white">
-                <service.icon size={24} />
-              </div>
-              <h3 className="mt-6 text-xl font-semibold text-ink">
-                {service.title}
-              </h3>
-              <p className="mt-3 text-sm leading-7 text-slate-600">
-                {service.description}
-              </p>
-            </motion.article>
-          ))}
-        </div>
-      </div>
-    </section>
+              <motion.div {...fadeUp}>
+                <p className="text-sm font-semibold uppercase tracking-[0.24em] text-ocean">
+                  {section.eyebrow}
+                </p>
+                <h2 className="mt-4 text-3xl font-semibold tracking-tight text-ink text-balance sm:text-5xl">
+                  {section.title}
+                </h2>
+                <p className="mt-6 text-lg leading-8 text-slate-600">
+                  {section.description}
+                </p>
+                <div className="mt-7 flex flex-wrap gap-3">
+                  {section.highlights.map((item) => (
+                    <span
+                      key={item}
+                      className="rounded border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm"
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+                <a
+                  href={section.href}
+                  className="mt-8 inline-flex items-center justify-center gap-2 rounded bg-ocean px-6 py-4 text-sm font-bold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-blue-700"
+                >
+                  {section.linkLabel} <ArrowRight size={18} />
+                </a>
+              </motion.div>
+              <motion.a
+                {...fadeUp}
+                href={section.href}
+                className="group block rounded border border-slate-200 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:border-ocean/40"
+                aria-label={section.linkLabel}
+              >
+                <div className="flex items-center justify-between gap-6 border-b border-slate-200 pb-6">
+                  <div className="grid h-16 w-16 place-items-center rounded bg-blue-50 text-ocean transition group-hover:bg-ocean group-hover:text-white">
+                    <Icon size={31} />
+                  </div>
+                  <ArrowRight
+                    size={26}
+                    className="text-slate-300 transition group-hover:translate-x-1 group-hover:text-ocean"
+                  />
+                </div>
+                <div className="mt-7 grid gap-4">
+                  {section.highlights.map((item) => (
+                    <div
+                      key={item}
+                      className="flex items-center gap-3 rounded bg-slate-50 px-4 py-4 text-sm font-semibold text-slate-700"
+                    >
+                      <CheckCircle2 size={18} className="shrink-0 text-ocean" />
+                      {item}
+                    </div>
+                  ))}
+                </div>
+                <p className="mt-7 text-sm font-bold text-ocean">
+                  Click to open full details
+                </p>
+              </motion.a>
+            </div>
+          </section>
+        );
+      })}
+    </>
   );
 }
 
@@ -334,12 +382,12 @@ function GlobalPresence() {
             Global Presence
           </p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-ink text-balance sm:text-5xl">
-            Support coverage across international regions, including Greenland.
+            Service support for clients across international regions.
           </h2>
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            We support distributed companies through remote-first delivery,
-            vendor coordination, monitoring, and infrastructure expertise across
-            global operating zones.
+            We support clients with remote-first software delivery, tax filing
+            coordination, accounting records, reporting, and clear business
+            communication across different operating regions.
           </p>
         </motion.div>
         <motion.div
@@ -434,8 +482,8 @@ function Projects() {
       <div className="section-shell">
         <SectionIntro
           eyebrow="Portfolio"
-          title="Project experience across software, enterprise systems, and infrastructure."
-          description="Representative project categories that reflect the kind of technical outcomes Kaixen Outsourcing delivers for global teams."
+          title="Service experience across software, tax, and accounting work."
+          description="Representative service categories that reflect the practical outcomes Kaixen delivers for businesses and individual clients."
         />
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {projects.map((project) => (
@@ -473,7 +521,7 @@ function Testimonials() {
         <SectionIntro
           eyebrow="Testimonials"
           title="Trusted by teams that value clarity, speed, and reliability."
-          description="Professional feedback from client scenarios across operations, infrastructure, and software delivery."
+          description="Professional feedback from client scenarios across software, tax filing, and accounting support."
         />
         <motion.div
           {...fadeUp}
@@ -535,12 +583,11 @@ function Contact() {
             Contact
           </p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-balance sm:text-5xl">
-            Start a conversation with Kaixen Outsourcing.
+            Start a conversation with Kaixen.
           </h2>
           <p className="mt-6 text-lg leading-8 text-slate-300">
-            Share your IT outsourcing, infrastructure, support, or software
-            development requirement and our team will respond with a practical
-            next step.
+            Share your software, tax filing, or accounting requirement and our
+            team will respond with a practical next step.
           </p>
           <div className="mt-9 grid gap-4">
             <a
@@ -640,11 +687,11 @@ function Footer() {
             <span className="grid h-10 w-10 place-items-center rounded bg-gradient-to-br from-ocean to-cyanline font-black">
               K
             </span>
-            <span className="font-semibold">Kaixen Outsourcing</span>
+            <span className="font-semibold">Kaixen</span>
           </div>
           <p className="mt-5 max-w-sm text-sm leading-7 text-slate-400">
-            Global IT outsourcing, technical support, infrastructure, and
-            software development for modern enterprises.
+            Software development, tax filing, accounting, and practical business
+            support for modern clients.
           </p>
         </div>
         <div>
@@ -660,13 +707,13 @@ function Footer() {
         <div>
           <p className="font-semibold">Services</p>
           <div className="mt-4 grid gap-3 text-sm text-slate-400">
-            {services.slice(0, 5).map((service) => (
+            {landingSections.map((service) => (
               <a
-                key={service.title}
-                href="#services"
+                key={service.id}
+                href={service.href}
                 className="hover:text-white"
               >
-                {service.title}
+                {service.eyebrow}
               </a>
             ))}
           </div>
@@ -681,7 +728,7 @@ function Footer() {
                 rel="noopener noreferrer"
                 href="https://www.linkedin.com/company/kaizan-outsourcing/"
                 className="grid h-10 w-10 place-items-center rounded border border-white/10 text-sm font-bold text-slate-300 hover:bg-white/10"
-                aria-label={`Kaixen Outsourcing ${label}`}
+                aria-label={`Kaixen ${label}`}
               >
                 {label}
               </a>
@@ -696,7 +743,7 @@ function Footer() {
         </div>
       </div>
       <div className="section-shell mt-10 border-t border-white/10 pt-6 text-sm text-slate-500">
-        Copyright © {year} Kaixen Outsourcing. All rights reserved.
+        Copyright © {year} Kaixen. All rights reserved.
       </div>
     </footer>
   );
@@ -715,6 +762,139 @@ export default function KaizenWebsite() {
         <Projects />
         {/* <Testimonials /> */}
         <Contact />
+      </main>
+      <Footer />
+    </>
+  );
+}
+
+export function ServiceDetailPage({
+  serviceKey,
+}: {
+  serviceKey: keyof typeof serviceDetails;
+}) {
+  const service = serviceDetails[serviceKey];
+  const Icon = service.icon;
+
+  return (
+    <>
+      <Navbar />
+      <main className="bg-white">
+        <section className="relative overflow-hidden bg-midnight pt-28 text-white sm:pt-32">
+          <img
+            src={service.heroImage}
+            alt=""
+            className="absolute inset-0 h-full w-full object-cover opacity-45"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(90deg,#07111f_0%,rgba(7,17,31,0.94)_48%,rgba(7,17,31,0.45)_100%)]" />
+          <div className="absolute inset-0 dark-grid opacity-60" />
+          <div className="section-shell relative py-20 sm:py-24">
+            <a
+              href={`/#${serviceKey}`}
+              className="inline-flex items-center gap-2 text-sm font-semibold text-cyanline hover:text-white"
+            >
+              <ArrowLeft size={17} /> Back to section
+            </a>
+            <div className="mt-8 grid max-w-5xl gap-7">
+              <div className="grid h-16 w-16 place-items-center rounded bg-white text-ocean shadow-glow">
+                <Icon size={32} />
+              </div>
+              <p className="text-sm font-semibold uppercase tracking-[0.24em] text-cyanline">
+                {service.eyebrow}
+              </p>
+              <h1 className="max-w-4xl text-balance text-4xl font-semibold tracking-tight sm:text-6xl">
+                {service.title}
+              </h1>
+              <p className="max-w-3xl text-lg leading-8 text-slate-200 sm:text-xl">
+                {service.summary}
+              </p>
+              <a
+                href="/#contact"
+                className="inline-flex w-fit items-center justify-center gap-2 rounded bg-white px-6 py-4 text-sm font-bold text-midnight shadow-glow transition hover:-translate-y-0.5 hover:bg-cyan-50"
+              >
+                {service.cta} <ArrowRight size={18} />
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section className="section-padding bg-white">
+          <div className="section-shell grid gap-10 lg:grid-cols-[0.85fr_1.15fr]">
+            <motion.div {...fadeUp}>
+              <p className="text-sm font-semibold uppercase tracking-[0.24em] text-ocean">
+                Overview
+              </p>
+              <h2 className="mt-4 text-3xl font-semibold tracking-tight text-ink text-balance sm:text-5xl">
+                What this service includes
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-slate-600">
+                {service.overview}
+              </p>
+            </motion.div>
+            <motion.div
+              {...fadeUp}
+              className="grid gap-4 sm:grid-cols-2"
+            >
+              {service.services.map((item) => (
+                <div
+                  key={item}
+                  className="flex gap-3 rounded border border-slate-200 bg-slate-50 p-5 text-sm font-semibold leading-6 text-slate-700"
+                >
+                  <CheckCircle2 size={19} className="mt-0.5 shrink-0 text-ocean" />
+                  {item}
+                </div>
+              ))}
+            </motion.div>
+          </div>
+        </section>
+
+        <section className="section-padding bg-slate-50">
+          <div className="section-shell">
+            <SectionIntro
+              eyebrow="Process"
+              title="Simple steps, clear communication, reliable delivery."
+              description="Each engagement is handled with practical discovery, organized execution, and ongoing support after delivery."
+            />
+            <div className="mt-12 grid gap-5 md:grid-cols-3">
+              {service.process.map((step, index) => (
+                <motion.div
+                  key={step}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-80px" }}
+                  transition={{ duration: 0.5, delay: index * 0.05 }}
+                  className="rounded border border-slate-200 bg-white p-6 shadow-sm"
+                >
+                  <p className="grid h-11 w-11 place-items-center rounded bg-blue-50 text-sm font-black text-ocean">
+                    {index + 1}
+                  </p>
+                  <h3 className="mt-5 text-xl font-semibold text-ink">
+                    {step}
+                  </h3>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-midnight py-16 text-white">
+          <div className="section-shell flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+            <div>
+              <p className="text-sm font-semibold uppercase tracking-[0.24em] text-cyanline">
+                Ready
+              </p>
+              <h2 className="mt-3 text-3xl font-semibold tracking-tight">
+                Let&apos;s talk about your requirement.
+              </h2>
+            </div>
+            <a
+              href="/#contact"
+              className="inline-flex items-center justify-center gap-2 rounded bg-white px-6 py-4 text-sm font-bold text-midnight transition hover:-translate-y-0.5 hover:bg-cyan-50"
+            >
+              Contact Us <ArrowRight size={18} />
+            </a>
+          </div>
+        </section>
       </main>
       <Footer />
     </>

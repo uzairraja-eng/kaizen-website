@@ -1,169 +1,259 @@
 ﻿import {
-  Activity,
   Boxes,
+  BriefcaseBusiness,
+  Calculator,
   CheckCircle2,
-  Cloud,
   Code2,
-  Cpu,
-  Globe2,
+  FileCheck2,
+  FileText,
   Headphones,
-  Laptop,
   LifeBuoy,
   LockKeyhole,
+  MessageCircle,
   Network,
   PhoneCall,
   Rocket,
-  ServerCog,
   ShieldCheck,
-  Smartphone,
   Users2,
-  Wifi,
   Zap,
 } from "lucide-react";
 
 export const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Why Us", href: "#why-us" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/#home" },
+  { label: "Software", href: "/#software" },
+  { label: "Tax Filing", href: "/#tax" },
+  { label: "Accounting", href: "/#accounting" },
+  { label: "About", href: "/#about" },
+  { label: "Contact", href: "/#contact" },
 ];
+
+export const landingSections = [
+  {
+    id: "software",
+    eyebrow: "Software",
+    title: "Custom software built around your business workflow.",
+    description:
+      "We design and develop secure web apps, dashboards, portals, integrations, and automation tools that help teams work faster with cleaner systems.",
+    href: "/software",
+    linkLabel: "View Software Details",
+    icon: Code2,
+    highlights: ["Business web apps", "Dashboards and portals", "API integrations"],
+  },
+  {
+    id: "tax",
+    eyebrow: "Tax Filing",
+    title: "Tax filing services for individuals and businesses.",
+    description:
+      "Our tax support helps clients prepare, organize, and file returns with clear documentation, practical guidance, and reliable follow-through.",
+    href: "/tax",
+    linkLabel: "View Tax Services",
+    icon: FileCheck2,
+    highlights: ["Return preparation", "Document review", "Filing support"],
+  },
+  {
+    id: "accounting",
+    eyebrow: "Accounting",
+    title: "Accounting services that keep your records clear.",
+    description:
+      "We support bookkeeping, reconciliations, reports, payroll coordination, and monthly accounting so business owners can make better financial decisions.",
+    href: "/accounting",
+    linkLabel: "View Accounting Services",
+    icon: Calculator,
+    highlights: ["Bookkeeping", "Monthly reports", "Account reconciliation"],
+  },
+];
+
+export const serviceDetails = {
+  software: {
+    eyebrow: "Software Solutions",
+    title: "Software development services for modern business operations.",
+    summary:
+      "Kaixen builds practical software that removes manual work, connects departments, and gives leadership reliable visibility into daily operations.",
+    icon: Code2,
+    heroImage: "/images/kaizen-global-tech.svg",
+    overview:
+      "From customer portals and internal dashboards to SaaS platforms and integrations, our team plans, designs, develops, tests, and supports systems that match real business workflows.",
+    services: [
+      "Custom web application development",
+      "Business dashboards and admin panels",
+      "CRM, ERP, and workflow automation",
+      "API integrations and third-party system connections",
+      "Database design, reporting, and analytics modules",
+      "Maintenance, upgrades, and long-term technical support",
+    ],
+    process: [
+      "Requirement discovery and workflow mapping",
+      "UI planning, development, and quality testing",
+      "Deployment, training support, and continuous improvement",
+    ],
+    cta: "Discuss a Software Project",
+  },
+  tax: {
+    eyebrow: "Tax Filing Services",
+    title: "Tax filing support with organized documents and clear guidance.",
+    summary:
+      "We help individuals, freelancers, and businesses prepare their tax information, review documents, and complete filing steps with dependable support.",
+    icon: FileText,
+    heroImage: "/images/kaizen-global-tech.svg",
+    overview:
+      "Our tax service is designed for clients who want their records reviewed carefully, filing requirements handled on time, and communication kept simple throughout the process.",
+    services: [
+      "Individual tax return preparation support",
+      "Business tax filing coordination",
+      "Freelancer and contractor income organization",
+      "Expense review and document preparation",
+      "Tax record cleanup and filing checklists",
+      "Year-end filing support and follow-up",
+    ],
+    process: [
+      "Collect income, expense, and identity documents",
+      "Review records and prepare filing information",
+      "Submit, confirm, and support post-filing questions",
+    ],
+    cta: "Start Tax Filing",
+  },
+  accounting: {
+    eyebrow: "Accounting Services",
+    title: "Accounting and bookkeeping services for cleaner business control.",
+    summary:
+      "We help businesses maintain accurate records, reconcile accounts, prepare reports, and stay financially organized month after month.",
+    icon: BriefcaseBusiness,
+    heroImage: "/images/kaizen-global-tech.svg",
+    overview:
+      "Our accounting support gives companies a reliable back-office finance function, from daily transaction recording to management reports and year-end preparation.",
+    services: [
+      "Bookkeeping and transaction categorization",
+      "Bank and account reconciliation",
+      "Monthly financial reporting",
+      "Accounts payable and receivable support",
+      "Payroll coordination and expense tracking",
+      "Year-end accounting preparation",
+    ],
+    process: [
+      "Set up account structure and reporting needs",
+      "Maintain books, reconcile balances, and review records",
+      "Deliver reports with practical finance visibility",
+    ],
+    cta: "Talk to an Accountant",
+  },
+};
 
 export const services = [
   {
-    title: "IT Hardware Outsourcing",
-    description:
-      "Procurement, lifecycle planning, device readiness, and distributed hardware support.",
-    icon: Cpu,
-  },
-  {
     title: "Software Development",
     description:
-      "Custom business systems, integrations, SaaS platforms, and secure product engineering.",
+      "Custom business systems, integrations, dashboards, portals, and secure product engineering.",
     icon: Code2,
   },
   {
-    title: "Web Development",
+    title: "Tax Filing Services",
     description:
-      "High-performance websites, portals, dashboards, and conversion-focused digital platforms.",
-    icon: Laptop,
+      "Tax return preparation support, document organization, review, and filing coordination.",
+    icon: FileCheck2,
   },
   {
-    title: "Mobile App Development",
+    title: "Accounting Services",
     description:
-      "Native-quality iOS and Android applications for customers, teams, and field operations.",
-    icon: Smartphone,
+      "Bookkeeping, reconciliation, monthly reporting, payroll coordination, and finance records.",
+    icon: Calculator,
   },
   {
-    title: "Cloud Solutions",
+    title: "Bookkeeping",
     description:
-      "Cloud migration, DevOps foundations, hosting architecture, and managed optimization.",
-    icon: Cloud,
+      "Clean transaction recording, expense categorization, ledgers, and monthly books.",
+    icon: BriefcaseBusiness,
   },
   {
-    title: "Technical Support",
+    title: "Business Reports",
     description:
-      "Responsive remote support, helpdesk operations, escalation handling, and user care.",
+      "Clear financial and operational reports that help owners understand business performance.",
+    icon: FileText,
+  },
+  {
+    title: "Business Support",
+    description:
+      "Practical coordination and communication support for software, tax, and accounting work.",
     icon: Headphones,
-  },
-  {
-    title: "Network Solutions",
-    description:
-      "Secure connectivity, enterprise networks, VPN architecture, and performance tuning.",
-    icon: Wifi,
-  },
-  {
-    title: "Infrastructure Management",
-    description:
-      "Servers, endpoints, identity, storage, continuity, and operational governance.",
-    icon: ServerCog,
-  },
-  {
-    title: "System Monitoring",
-    description:
-      "Proactive monitoring, alerts, uptime visibility, and incident prevention workflows.",
-    icon: Activity,
   },
 ];
 
 export const strengths = [
-  { title: "Global Reach", icon: Globe2 },
+  { title: "Clear Communication", icon: MessageCircle },
   { title: "Experienced Team", icon: Users2 },
-  { title: "Arctic Region Coverage", icon: Activity },
-  { title: "Fast Technical Support", icon: Zap },
-  { title: "Secure IT Solutions", icon: ShieldCheck },
-  { title: "Scalable Systems", icon: Boxes },
+  { title: "Reliable Documentation", icon: FileCheck2 },
+  { title: "Fast Response", icon: Zap },
+  { title: "Secure Client Records", icon: ShieldCheck },
+  { title: "Practical Systems", icon: Boxes },
   { title: "Client Satisfaction", icon: CheckCircle2 },
-  { title: "24/7 Assistance", icon: LifeBuoy },
-  { title: "Resilient Delivery", icon: LockKeyhole },
+  { title: "Ongoing Assistance", icon: LifeBuoy },
+  { title: "Confidential Delivery", icon: LockKeyhole },
 ];
 
 export const projects = [
   {
-    title: "Software Systems",
-    category: "Custom platforms",
+    title: "Software Projects",
+    category: "Custom development",
     description:
       "Workflow automation, secure portals, internal business systems, and reporting products.",
-    metrics: "42% faster operations",
+    metrics: "Cleaner daily workflows",
   },
   {
-    title: "Enterprise Solutions",
-    category: "Infrastructure + apps",
+    title: "Tax Filing",
+    category: "Filing support",
     description:
-      "Integrated enterprise stacks that connect identity, cloud, support, and business tools.",
-    metrics: "99.9% service visibility",
+      "Document preparation, return support, filing coordination, and practical client guidance.",
+    metrics: "Organized filing process",
   },
   {
-    title: "Mobile Apps",
-    category: "Cross-platform delivery",
+    title: "Accounting Records",
+    category: "Bookkeeping",
     description:
-      "Polished mobile experiences for service teams, customer portals, and field workflows.",
-    metrics: "3x quicker field updates",
+      "Monthly books, reconciliations, expense tracking, and finance record cleanup.",
+    metrics: "Clearer financial records",
   },
   {
-    title: "IT Infrastructure Projects",
-    category: "Managed technology",
+    title: "Business Reports",
+    category: "Management support",
     description:
-      "Multi-region hardware programs, network rollouts, monitoring, and managed support.",
-    metrics: "24/7 operating coverage",
+      "Simple reports that help clients review income, expenses, and business performance.",
+    metrics: "Better decision visibility",
   },
 ];
 
 export const testimonials = [
   {
     quote:
-      "Kaixen Outsourcing gave us a dependable global support layer and delivered a clean software platform without slowing our internal teams.",
+      "Kaixen gave us a clean software platform and kept communication simple from planning to launch.",
     name: "Maya Chen",
-    role: "Operations Director, FinTech Group",
+    role: "Operations Director",
   },
   {
     quote:
-      "Their infrastructure team handled our rollout with impressive discipline. Communication was clear, technical depth was strong, and support stayed fast.",
+      "Their accounting support made our monthly records easier to understand and much easier to manage.",
     name: "Daniel Reeves",
-    role: "Head of IT, Manufacturing Enterprise",
+    role: "Business Owner",
   },
   {
     quote:
-      "From cloud architecture to web development, Kaixen felt like an extension of our own team. Professional, responsive, and genuinely reliable.",
+      "The tax filing process was organized, clear, and handled with professional follow-up.",
     name: "Amara Ndlovu",
-    role: "Founder, Digital Services Company",
+    role: "Independent Consultant",
   },
 ];
 
 export const stats = [
-  { value: "40+", label: "Regions supported" },
-  { value: "24/7", label: "Technical coverage" },
-  { value: "99.9%", label: "Monitoring focus" },
-  { value: "10+", label: "Service disciplines" },
+  { value: "3", label: "Core service areas" },
+  { value: "24/7", label: "Inquiry access" },
+  { value: "100%", label: "Confidential handling" },
+  { value: "10+", label: "Business support tasks" },
 ];
 
 export const aboutCapabilities = [
-  "Hardware Outsourcing",
-  "Remote IT Support",
-  "Infrastructure Management",
   "Software Development",
+  "Tax Filing Services",
+  "Accounting Support",
   "Mobile & Web Solutions",
-  "Technical Consulting",
+  "Business Consulting",
 ];
 
 export const contactDetails = {

@@ -7,26 +7,26 @@ const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-int
 export const metadata: Metadata = {
   metadataBase: new URL("https://kaizenoutsourcing.com"),
   title: {
-    default: "Kaizen Outsourcing | Global IT Outsourcing & Software Development",
-    template: "%s | Kaizen Outsourcing"
+    default: "Kaixen | Software, Tax Filing & Accounting Services",
+    template: "%s | Kaixen"
   },
-  description: "Kaizen Outsourcing delivers global IT hardware outsourcing, technical support, infrastructure solutions, cloud services, and software development for modern enterprises.",
-  keywords: ["IT outsourcing", "software development company", "technical support", "IT hardware outsourcing", "infrastructure management", "cloud solutions", "Kaizen Outsourcing"],
-  authors: [{ name: "Kaizen Outsourcing" }],
-  creator: "Kaizen Outsourcing",
+  description: "Kaixen delivers custom software development, tax filing services, accounting support, and business support solutions.",
+  keywords: ["software development company", "tax filing services", "accounting services", "bookkeeping", "business support", "Kaixen"],
+  authors: [{ name: "Kaixen" }],
+  creator: "Kaixen",
   openGraph: {
-    title: "Kaizen Outsourcing | Global IT Outsourcing & Software Development",
-    description: "Trusted international technology partner for IT outsourcing, support, infrastructure, and software engineering.",
+    title: "Kaixen | Software, Tax Filing & Accounting Services",
+    description: "Trusted partner for software development, tax filing, accounting, and business support services.",
     url: "https://kaizenoutsourcing.com",
-    siteName: "Kaizen Outsourcing",
-    images: [{ url: "/images/kaizen-global-tech.svg", width: 1536, height: 900, alt: "Kaizen Outsourcing global technology operations visual" }],
+    siteName: "Kaixen",
+    images: [{ url: "/images/kaizen-global-tech.svg", width: 1536, height: 900, alt: "Kaixen business services visual" }],
     locale: "en_US",
     type: "website"
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kaizen Outsourcing",
-    description: "Global IT outsourcing, infrastructure, support, and software development solutions.",
+    title: "Kaixen",
+    description: "Software development, tax filing, accounting, and business support services.",
     images: ["/images/kaizen-global-tech.svg"]
   },
   robots: {
